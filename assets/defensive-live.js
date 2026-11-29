@@ -1,5 +1,5 @@
 // 自动生成：防守仓行情快照（SCHD / BRK.B / 黄金）
-// 生成时间：2026-11-29 15:51 北京时间
+// 生成时间：2026-11-30 01:06 北京时间
 window.DEFENSIVE_LIVE = {
   "items": {
     "schd": {
@@ -29,7 +29,7 @@ window.DEFENSIVE_LIVE = {
     }
   },
   "errors": [],
-  "generatedAt": "2026-11-29 15:51 北京时间",
+  "generatedAt": "2026-11-30 01:06 北京时间",
   "source": "Yahoo Finance",
   "fetchNote": "3/3 取价成功"
 };
