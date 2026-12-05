@@ -1,7 +1,7 @@
 // 自动生成：稳健仓市场快照（NDX / VIX / BTC / AHR999）
-// 生成时间：2026-12-05 06:41 北京时间
+// 生成时间：2026-12-05 16:15 北京时间
 window.MARKET_LIVE = {
-  "generatedAt": "2026-12-05 06:41 北京时间",
+  "generatedAt": "2026-12-05 16:15 北京时间",
   "updateFreq": "每日 3 次（08:30 / 16:30 / 23:00 北京时间）",
   "source": "Yahoo Finance",
   "errors": [],
@@ -11,17 +11,17 @@ window.MARKET_LIVE = {
     "dd": 14.24,
     "dataSource": "Yahoo Finance",
     "pe": 25.7836,
-    "peAsOf": "2026-12-03",
+    "peAsOf": "2026-12-04",
     "pePct": 18.4,
     "peSource": "雪球基金 · 蛋卷指数估值"
   },
   "btc": {
-    "price": 47209.36,
-    "ahr999": 0.1667,
-    "p200ma": 0.665,
-    "ma200": 71035,
+    "price": 44889.3,
+    "ahr999": 0.151,
+    "p200ma": 0.633,
+    "ma200": 70867,
     "hi52w": 97861,
-    "dd52w": 51.8,
+    "dd52w": 54.1,
     "ibit": 27.55,
     "mstr": 64.4,
     "mstr52w": 198,
@@ -37,8 +37,8 @@ window.MARKET_LIVE = {
         "price": 2.137,
         "nav": 1.8436,
         "navDate": "2026-12-03",
-        "adjNav": 1.7934,
-        "premium": 19.16,
+        "adjNav": 1.7935,
+        "premium": 19.15,
         "premiumRaw": 15.91,
         "basis": "净值 1.8436 × 指数 0.9741 × 汇率 0.9987",
         "signal": "溢价>8% · 换回场外",
@@ -51,7 +51,7 @@ window.MARKET_LIVE = {
         "nav": 1.3776,
         "navDate": "2026-12-03",
         "adjNav": 1.3401,
-        "premium": 17.53,
+        "premium": 17.52,
         "premiumRaw": 14.33,
         "basis": "净值 1.3776 × 指数 0.9741 × 汇率 0.9987",
         "signal": "溢价>8% · 换回场外",
@@ -63,7 +63,7 @@ window.MARKET_LIVE = {
         "price": 2.602,
         "nav": 2.2877,
         "navDate": "2026-12-03",
-        "adjNav": 2.2254,
+        "adjNav": 2.2255,
         "premium": 16.92,
         "premiumRaw": 13.74,
         "basis": "净值 2.2877 × 指数 0.9741 × 汇率 0.9987",
@@ -76,7 +76,7 @@ window.MARKET_LIVE = {
         "price": 2.373,
         "nav": 2.0946,
         "navDate": "2026-12-03",
-        "adjNav": 2.0376,
+        "adjNav": 2.0377,
         "premium": 16.46,
         "premiumRaw": 13.29,
         "basis": "净值 2.0946 × 指数 0.9741 × 汇率 0.9987",
@@ -89,8 +89,8 @@ window.MARKET_LIVE = {
         "price": 2.355,
         "nav": 2.0694,
         "navDate": "2026-12-03",
-        "adjNav": 2.013,
-        "premium": 16.99,
+        "adjNav": 2.0131,
+        "premium": 16.98,
         "premiumRaw": 13.8,
         "basis": "净值 2.0694 × 指数 0.9741 × 汇率 0.9987",
         "signal": "溢价>8% · 换回场外",
@@ -98,7 +98,7 @@ window.MARKET_LIVE = {
       }
     ],
     "note": "溢价率经指数与汇率修正；QDII 净值 T+2~T+3 滞后，未经修正的 raw 值仅供对照",
-    "updateAt": "2026-12-05 06:41 北京时间"
+    "updateAt": "2026-12-05 16:16 北京时间"
   },
   "fetchNote": "全部成功"
 };
