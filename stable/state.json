@@ -1528,10 +1528,23 @@
       "score": 70,
       "daily": 6000,
       "premium": 17.9
+    },
+    {
+      "date": "2026-12-08",
+      "pe": 24.78,
+      "pe_pct": 11.2,
+      "vix": 23.26,
+      "ndx": 26454,
+      "dd_pct": -15.65,
+      "tier": "low",
+      "phase": "①",
+      "score": 72,
+      "daily": 9000,
+      "premium": 20.2
     }
   ],
-  "last_data_hash": "25.06|22.14|26895",
-  "generatedAt": "2026-12-07 16:48 北京时间",
+  "last_data_hash": "24.78|23.26|26454",
+  "generatedAt": "2026-12-08 12:33 北京时间",
   "dataSource": "蛋卷 PE/分位/ROE + Yahoo NDX/VIX/52周高 + 腾讯gtimg现价 + 东财513100净值（指数·汇率修正）",
-  "lastNote": "全部成功"
+  "lastNote": "回填 2026-12-08: 无历史K线，跳过"
 }
