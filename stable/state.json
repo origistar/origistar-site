@@ -1544,20 +1544,20 @@
     },
     {
       "date": "2026-12-09",
-      "pe": 24.78,
-      "pe_pct": 11.2,
-      "vix": 21.59,
-      "ndx": 26705,
-      "dd_pct": -14.85,
+      "pe": 24.99,
+      "pe_pct": 12.3,
+      "vix": 22.65,
+      "ndx": 26691,
+      "dd_pct": -14.89,
       "tier": "low",
       "phase": "①",
-      "score": 70,
+      "score": 71,
       "daily": 6000,
-      "premium": 19.4
+      "premium": 17.9
     }
   ],
-  "last_data_hash": "24.78|21.59|26705",
-  "generatedAt": "2026-12-09 04:45 北京时间",
+  "last_data_hash": "24.99|22.65|26691",
+  "generatedAt": "2026-12-09 19:53 北京时间",
   "dataSource": "蛋卷 PE/分位/ROE + Yahoo NDX/VIX/52周高 + 腾讯gtimg现价 + 东财513100净值（指数·汇率修正）",
-  "lastNote": "回填 2026-12-09: 无历史K线，跳过"
+  "lastNote": "全部成功"
 }
