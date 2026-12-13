@@ -1605,11 +1605,11 @@
       "phase": "①",
       "score": 73,
       "daily": 9000,
-      "premium": 16.9
+      "premium": 17
     }
   ],
   "last_data_hash": "24.44|23.25|26313",
-  "generatedAt": "2026-12-13 08:27 北京时间",
+  "generatedAt": "2026-12-13 21:47 北京时间",
   "dataSource": "蛋卷 PE/分位/ROE + Yahoo NDX/VIX/52周高 + 腾讯gtimg现价 + 东财513100净值（指数·汇率修正）",
   "lastNote": "全部成功"
 }
