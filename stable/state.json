@@ -1728,18 +1728,18 @@
       "date": "2026-12-23",
       "pe": 28.09,
       "pe_pct": 35.2,
-      "vix": 17.35,
-      "ndx": 27528,
-      "dd_pct": -12.22,
+      "vix": 16.79,
+      "ndx": 27604,
+      "dd_pct": -11.98,
       "tier": "mid_low",
       "phase": "①",
-      "score": 56,
+      "score": 55,
       "daily": 3000,
-      "premium": 19.2
+      "premium": 21.3
     }
   ],
-  "last_data_hash": "28.09|17.35|27528",
-  "generatedAt": "2026-12-23 14:25 北京时间",
+  "last_data_hash": "28.09|16.79|27604",
+  "generatedAt": "2026-12-23 23:57 北京时间",
   "dataSource": "蛋卷 PE/分位/ROE + Yahoo NDX/VIX/52周高 + 腾讯gtimg现价 + 东财513100净值（指数·汇率修正）",
   "lastNote": "全部成功"
 }
