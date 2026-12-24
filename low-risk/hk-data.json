@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 14:35",
+  "updated": "2026-12-24 23:51",
   "threshold": 100,
   "stocks": [
     {
@@ -226,10 +226,10 @@
       "_connectForecast": "納入",
       "_researched": true,
       "_price": 103.6,
-      "_floatCap": 117.6,
-      "_mktCap": 435.3,
+      "_floatCap": 117.11,
+      "_mktCap": 434.81,
       "_connectNeed": 100,
-      "_connectGapPct": 335.3,
+      "_connectGapPct": 334.8,
       "_connectStatus": "已达标",
       "_connectDone": true,
       "_connectDays": -108,
@@ -568,8 +568,8 @@
       "industry": "药品及生物科技",
       "_autoUpdated": true,
       "_price": 7.765,
-      "_floatCap": 83.26,
-      "_mktCap": 91,
+      "_floatCap": 83.24,
+      "_mktCap": 90.97,
       "_connectNeed": 100,
       "_connectGapPct": -9,
       "_connectStatus": "差 9%",
@@ -1901,7 +1901,7 @@
       "connectDate": "2026-09-21",
       "industry": "存储+计算+模拟芯片(AH)",
       "advice": "AH股,上市(8-25)后稳价期结束即自动入通(约9-20~9-24),与100亿市值门槛无关。芯片AH通常H较A折价,暗盘/首日若H显著低于A股比价可捞。基石11家(46.7%)含广发/高毅/工银理财,质量中上。打新资金可适度加仓,重点盯暗盘相对A股折价幅度定捞货价;潜在AH溢价见卡片(发行价vs A股)。",
-      "_aPrice": 81.25,
+      "_aPrice": 81.24,
       "_ahPotential": 8.818223580391038,
       "_connectMethod": "AH股納入",
       "_connectCoveragePct": 97.4518,
@@ -1917,7 +1917,7 @@
       "_chgFromIpo": -23.35,
       "_floatCap": 24.65,
       "_mktCap": 404.98,
-      "_ahPremium": -12.0777,
+      "_ahPremium": -12.1507,
       "_connectNeed": 0,
       "_connectStatus": "A+H · 免市值门槛",
       "_connectGapPct": null,
@@ -2239,7 +2239,7 @@
       "_autoUpdated": true
     }
   ],
-  "hkdCnyRate": 0.852711,
+  "hkdCnyRate": 0.852108,
   "dataSource": "腾讯 gtimg（行情/市值）；新浪（HKD/CNY 汇率）；东财港股 F10（发行价/上市日/行业/每手股数/发行股数/总股本/IPO 发现）；标准锁定期为规则推算（基石6个月/控股股东12个月）；保荐人/基石/评分/建议无免费公开 API，由研究库继承或人工维护",
   "updateFreq": "每日 3 次（北京时间 08:30 / 16:30 / 23:00）",
   "errors": [],
