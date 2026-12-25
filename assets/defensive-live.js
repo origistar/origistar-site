@@ -1,18 +1,18 @@
 // 自动生成：防守仓行情快照（SCHD / BRK.B / 黄金）
-// 生成时间：2026-12-24 23:51 北京时间
+// 生成时间：2026-12-25 14:48 北京时间
 window.DEFENSIVE_LIVE = {
   "items": {
     "schd": {
-      "price": 34.785,
+      "price": 34.82,
       "zone": "暂停",
       "coefficient": 0,
       "zoneType": "down",
-      "yieldPct": 3.05,
+      "yieldPct": 3.04,
       "symbol": "SCHD",
       "dataSource": "Yahoo Finance"
     },
     "brk": {
-      "price": 587.58,
+      "price": 587.84,
       "zone": "不投",
       "coefficient": 0,
       "zoneType": "down",
@@ -21,7 +21,7 @@ window.DEFENSIVE_LIVE = {
       "dataSource": "Yahoo Finance"
     },
     "gold": {
-      "price": 3653.2,
+      "price": 3646.7,
       "zone": "建仓",
       "zoneType": "up",
       "symbol": "GC=F",
@@ -29,7 +29,7 @@ window.DEFENSIVE_LIVE = {
     }
   },
   "errors": [],
-  "generatedAt": "2026-12-24 23:51 北京时间",
+  "generatedAt": "2026-12-25 14:48 北京时间",
   "source": "Yahoo Finance",
   "fetchNote": "3/3 取价成功"
 };
