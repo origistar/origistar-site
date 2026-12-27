@@ -1787,11 +1787,11 @@
       "phase": "①",
       "score": 51,
       "daily": 3000,
-      "premium": 19.7
+      "premium": null
     }
   ],
   "last_data_hash": "28.65|14.82|28004",
-  "generatedAt": "2026-12-27 03:36 北京时间",
+  "generatedAt": "2026-12-27 14:23 北京时间",
   "dataSource": "蛋卷 PE/分位/ROE + Yahoo NDX/VIX/52周高 + 腾讯gtimg现价 + 东财513100净值（指数·汇率修正）",
-  "lastNote": "全部成功"
+  "lastNote": "溢价率: Command failed: curl -s -m 25 -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 -H Accept: application/json -H Referer: http://fund.eastmoney.com/ https://api.fund.eastmoney.com/f10/lsjz?fundCode=513100&pageIndex=1&pageSize=1\n"
 }
