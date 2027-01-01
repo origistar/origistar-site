@@ -1,7 +1,7 @@
 // 自动生成：稳健仓市场快照（NDX / VIX / BTC / AHR999）
-// 生成时间：2027-01-01 15:29 北京时间
+// 生成时间：2027-01-02 00:52 北京时间
 window.MARKET_LIVE = {
-  "generatedAt": "2027-01-01 15:29 北京时间",
+  "generatedAt": "2027-01-02 00:52 北京时间",
   "updateFreq": "每日 3 次（08:30 / 16:30 / 23:00 北京时间）",
   "source": "Yahoo Finance",
   "errors": [],
@@ -16,12 +16,12 @@ window.MARKET_LIVE = {
     "peSource": "雪球基金 · 蛋卷指数估值"
   },
   "btc": {
-    "price": 49260.19,
-    "ahr999": 0.1852,
-    "p200ma": 0.725,
-    "ma200": 67933,
+    "price": 49054.72,
+    "ahr999": 0.1836,
+    "p200ma": 0.722,
+    "ma200": 67932,
     "hi52w": 97861,
-    "dd52w": 49.7,
+    "dd52w": 49.9,
     "ibit": 27.86,
     "mstr": 64.1,
     "mstr52w": 197,
@@ -37,10 +37,10 @@ window.MARKET_LIVE = {
         "price": 2.181,
         "nav": 1.8379,
         "navDate": "2026-12-30",
-        "adjNav": 1.8295,
-        "premium": 19.21,
+        "adjNav": 1.8324,
+        "premium": 19.02,
         "premiumRaw": 18.67,
-        "basis": "净值 1.8379 × 指数 0.9894 × 汇率 1.0060",
+        "basis": "净值 1.8379 × 指数 0.9894 × 汇率 1.0076",
         "signal": "溢价>8% · 换回场外",
         "dataSource": "腾讯 gtimg 现价 + 东财基金净值 + Yahoo NDX/CNY 修正"
       },
@@ -50,10 +50,10 @@ window.MARKET_LIVE = {
         "price": 1.62,
         "nav": 1.373,
         "navDate": "2026-12-30",
-        "adjNav": 1.3667,
-        "premium": 18.53,
+        "adjNav": 1.3689,
+        "premium": 18.34,
         "premiumRaw": 17.99,
-        "basis": "净值 1.373 × 指数 0.9894 × 汇率 1.0060",
+        "basis": "净值 1.373 × 指数 0.9894 × 汇率 1.0076",
         "signal": "溢价>8% · 换回场外",
         "dataSource": "腾讯 gtimg 现价 + 东财基金净值 + Yahoo NDX/CNY 修正"
       },
@@ -63,10 +63,10 @@ window.MARKET_LIVE = {
         "price": 2.679,
         "nav": 2.2833,
         "navDate": "2026-12-30",
-        "adjNav": 2.2728,
-        "premium": 17.87,
+        "adjNav": 2.2765,
+        "premium": 17.68,
         "premiumRaw": 17.33,
-        "basis": "净值 2.2833 × 指数 0.9894 × 汇率 1.0060",
+        "basis": "净值 2.2833 × 指数 0.9894 × 汇率 1.0076",
         "signal": "溢价>8% · 换回场外",
         "dataSource": "腾讯 gtimg 现价 + 东财基金净值 + Yahoo NDX/CNY 修正"
       },
@@ -76,10 +76,10 @@ window.MARKET_LIVE = {
         "price": 2.409,
         "nav": 2.0902,
         "navDate": "2026-12-30",
-        "adjNav": 2.0806,
-        "premium": 15.78,
+        "adjNav": 2.084,
+        "premium": 15.6,
         "premiumRaw": 15.25,
-        "basis": "净值 2.0902 × 指数 0.9894 × 汇率 1.0060",
+        "basis": "净值 2.0902 × 指数 0.9894 × 汇率 1.0076",
         "signal": "溢价>8% · 换回场外",
         "dataSource": "腾讯 gtimg 现价 + 东财基金净值 + Yahoo NDX/CNY 修正"
       },
@@ -89,16 +89,16 @@ window.MARKET_LIVE = {
         "price": 2.383,
         "nav": 2.0633,
         "navDate": "2026-12-30",
-        "adjNav": 2.0538,
-        "premium": 16.03,
+        "adjNav": 2.0571,
+        "premium": 15.84,
         "premiumRaw": 15.49,
-        "basis": "净值 2.0633 × 指数 0.9894 × 汇率 1.0060",
+        "basis": "净值 2.0633 × 指数 0.9894 × 汇率 1.0076",
         "signal": "溢价>8% · 换回场外",
         "dataSource": "腾讯 gtimg 现价 + 东财基金净值 + Yahoo NDX/CNY 修正"
       }
     ],
     "note": "溢价率经指数与汇率修正；QDII 净值 T+2~T+3 滞后，未经修正的 raw 值仅供对照",
-    "updateAt": "2027-01-01 15:29 北京时间"
+    "updateAt": "2027-01-02 00:52 北京时间"
   },
   "fetchNote": "全部成功"
 };
